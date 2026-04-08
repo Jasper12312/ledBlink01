@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP32 Login</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+</head>
+<body>
+
+    <div class="login-container">
+        <h1>Welcome</h1>
+        <p>Please log in to control the ESP32</p>
+
+        <input type="email" id="email" placeholder="Email (e.g., user@esp32.com)">
+        <input type="password" id="password" placeholder="Password (Min 6 characters)">
+        
+        <p id="error-msg" style="color: red;"></p>
+
+        <button onclick="login()" class="auth-btn">Log In</button>
+        <button onclick="register()" class="auth-btn signup-btn">Create Account</button>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
